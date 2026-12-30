@@ -4,26 +4,42 @@
 
 ## Antigravity
 
-全局安装（推荐用软链接，方便以后 `git pull` 更新）：
+全局一键安装（推荐）：
 
 ```bash
-git clone <your-repo-url> ~/code/turn-off-the-gas   # 或使用本地已有目录
-ln -s ~/code/turn-off-the-gas ~/.agents/skills/turn-off-the-gas
+mkdir -p ~/.agents/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git ~/.agents/skills/turn-off-the-gas
 ```
 
-也可以放到某个工作区的 `.agents/skills/turn-off-the-gas/`，只在该项目中生效。
+或者当前工作区项目级挂载：
+
+```bash
+mkdir -p .agents/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git .agents/skills/turn-off-the-gas
+```
 
 重启会话后，Skill 列表中应出现 `turn-off-the-gas`。直接描述你的处境即可触发。
 
 ## Claude Code
 
 ```bash
-ln -s ~/code/turn-off-the-gas ~/.claude/skills/turn-off-the-gas
+# 全局安装（推荐）
+mkdir -p ~/.claude/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git ~/.claude/skills/turn-off-the-gas
+
+# 或项目级安装
+mkdir -p .claude/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git .claude/skills/turn-off-the-gas
 ```
 
 ## Codex / 其他支持 `SKILL.md` 的 Agent
 
-放到对应的 skills 目录即可，例如 `~/.codex/skills/turn-off-the-gas`。
+克隆到对应的 skills 目录即可，例如：
+
+```bash
+mkdir -p ~/.codex/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git ~/.codex/skills/turn-off-the-gas
+```
 
 ## Cursor / 普通网页版大模型
 

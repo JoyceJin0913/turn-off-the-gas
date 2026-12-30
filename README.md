@@ -74,7 +74,21 @@ turn-off-the-gas/
 
 ## 快速上手
 
-见 [INSTALL.md](./INSTALL.md)。装好后，直接跟你的 Agent 说话就行，例如：
+在 **Claude Code** 中一键安装：
+
+```bash
+mkdir -p ~/.claude/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git ~/.claude/skills/turn-off-the-gas
+```
+
+在 **Google Antigravity** 中一键安装：
+
+```bash
+mkdir -p ~/.agents/skills
+git clone https://github.com/JoyceJin0913/turn-off-the-gas.git ~/.agents/skills/turn-off-the-gas
+```
+
+更多环境（Codex、Cursor、网页端大模型）挂载方式请查看 [INSTALL.md](./INSTALL.md)。装好后，直接跟你的 Agent 说话就行，例如：
 
 - “我男朋友总说我太敏感，我现在真的分不清是不是我的问题。”
 - “我妈又说我白眼狼，我该怎么回她？”
